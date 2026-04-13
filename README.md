@@ -46,8 +46,8 @@ Intentional omissions:
 From a clean machine with Docker installed:
 
 ```bash
-git clone https://github.com/your-name/taskflow-piyus
-cd taskflow-piyus
+git clone https://github.com/piyushkumar101/taskflow-piyush-kumar.git
+cd taskflow-piyush-kumar
 docker compose up --build
 ```
 
@@ -97,7 +97,7 @@ Password: password123
 ## 6. API Reference
 Postman collection:
 
-- `docs/taskflow.postman_collection.json`
+- [docs/taskflow.postman_collection.json](docs/taskflow.postman_collection.json)
 
 Core endpoints:
 
